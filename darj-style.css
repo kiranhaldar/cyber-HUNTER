@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.black-screen {
+    background: #000000;
+    font-family: 'Courier New', monospace;
+    color: #ff3333;
+    padding: 20px;
+    min-height: 100vh;
+    position: relative;
+}
+
+body.black-screen::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255,0,0,0.05) 0%, transparent 80%);
+    pointer-events: none;
+    animation: redPulse 3s infinite;
+}
+
+@keyframes redPulse {
+    0% { opacity: 0.2; }
+    50% { opacity: 0.5; }
+    100% { opacity: 0.2; }
+}
+
+.dashboard {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: #050505;
+    border: 2px solid #ff0000;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 0 40px rgba(255,0,0,0.3);
+}
+
+.header {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+    border-bottom: 2px solid red;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.red-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    margin: 0 10px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.2; }
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.panel {
+    background: #0a0a0a;
+    border: 1px solid #ff3333;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.panel-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border-left: 4px solid red;
+    padding-left: 10px;
+}
+
+.threat-list, .log-list {
+    max-height: 250px;
+    overflow-y: auto;
+    font-size: 12px;
+}
+
+.threat-item {
+    padding: 5px;
+    border-bottom: 1px solid #330000;
+    color: #ff6666;
+}
+
+.radar-panel {
+    text-align: center;
+}
+
+canvas {
+    background: #000000;
+    border-radius: 50%;
+    box-shadow: 0 0 30px red;
+    margin: 10px auto;
+}
+
+.exit-btn {
+    background: #ff0000;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.exit-btn:hover {
+    background: #ff4444;
+    box-shadow: 0 0 15px red;
+}

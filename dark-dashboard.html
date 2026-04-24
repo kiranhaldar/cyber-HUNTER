@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 DARK WEB MONITOR 💀</title>
+    <link rel="stylesheet" href="dark-style.css">
+</head>
+<body class="black-screen">
+    <div class="dashboard">
+        <div class="header">
+            <span class="red-dot"></span> DARK WEB THREAT MONITOR v4.6.9 
+            <span class="red-dot"></span>
+        </div>
+        
+        <div class="main-grid">
+            <div class="panel threat-panel">
+                <div class="panel-title">🔥 LIVE THREATS 🔥</div>
+                <div id="threatList" class="threat-list"></div>
+            </div>
+            
+            <div class="panel radar-panel">
+                <canvas id="darkRadar" width="400" height="400"></canvas>
+                <div class="radar-stats">
+                    SCANNING: <span id="scanStatus">ACTIVE</span>
+                </div>
+            </div>
+            
+            <div class="panel stats-panel">
+                <div>💀 TOTAL INTRUSIONS: <span id="totalIntrusions">0</span></div>
+                <div>🔴 NEUTRALIZED: <span id="neutralized">0</span></div>
+                <div>⚠️ ACTIVE: <span id="activeThreats">0</span></div>
+                <div>📡 DARK WEB TRACERS: <span id="darkTracers">0</span></div>
+            </div>
+            
+            <div class="panel log-panel">
+                <div class="panel-title">📜 DARK WEB LOGS 📜</div>
+                <div id="attackLogs" class="log-list"></div>
+            </div>
+        </div>
+        
+        <button class="exit-btn" onclick="window.location.href='index.html'">⛔ EXIT HUNTER MODE ⛔</button>
+    </div>
+    <script src="dark-dashboard.js"></script>
+</body>
+</html>
